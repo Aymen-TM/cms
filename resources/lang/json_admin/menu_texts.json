@@ -1,0 +1,17 @@
+{
+    "MENU_HOME": "Accueil",
+    "MENU_LISTING": "Annonces",
+    "MENU_PRICING": "Tarifs",
+    "MENU_PAGES": "Pages",
+    "MENU_ABOUT": "À propos",
+    "MENU_LOCATION": "Ville",
+    "MENU_FAQ": "FAQ",
+    "MENU_BRAND": "Marque",
+    "MENU_BLOG": "Blog",
+    "MENU_CONTACT": "Contact",
+    "MENU_LOGIN_REGISTER": "Connexion / Inscription",
+    "MENU_DASHBOARD": "Tableau de bord",
+    "MENU_ADD_LISTING": "Ajouter une annonce",
+    "MENU_PRIVACY_POLICY": "Politique de confidentialité",
+    "MENU_TERMS_AND_CONDITIONS": "Conditions générales"
+}
